@@ -20,7 +20,7 @@ describe("EventsPage (through the whole app)", () => {
     const { w } = await mountApp();
     expect(w.text()).toContain("Loading...");
     await flushPromises();
-    expect(w.findAll("article")).toHaveLength(6);
+    expect(w.findAll("article")).toHaveLength(7);
     expect(w.find("article a").attributes("href")).toBe("/events/1");
   });
 
@@ -41,7 +41,7 @@ describe("EventsPage (through the whole app)", () => {
     routes["GET /events"] = sampleEvents;
     await w.find("[role=alert] button").trigger("click");
     await flushPromises();
-    expect(w.findAll("article")).toHaveLength(6);
+    expect(w.findAll("article")).toHaveLength(7);
   });
 
   it("books a seat from the detail page and lands on My bookings", async () => {

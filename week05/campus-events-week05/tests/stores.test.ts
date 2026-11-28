@@ -15,7 +15,7 @@ describe("events store", () => {
     expect(store.status).toBe("loading");
     await p;
     expect(store.status).toBe("success");
-    expect(store.events).toHaveLength(6);
+    expect(store.events).toHaveLength(7);
     expect(store.byId(2)?.title).toBe("Git Workshop");
   });
 
